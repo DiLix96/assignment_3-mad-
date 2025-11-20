@@ -1,0 +1,38 @@
+include: package:flutter_lints/flutter.yaml
+
+# Curated, compatible set of additional lints on top of flutter_lints.
+# Removed deprecated/unknown rules to avoid analyzer warnings on modern SDKs.
+linter:
+  rules:
+    # Style & consts (turned off to reduce non-critical analyzer noise)
+    prefer_const_constructors: false
+    prefer_const_literals_to_create_immutables: false
+    prefer_const_declarations: false
+
+    # Readability & safety (some are enforced elsewhere or are low-priority)
+    prefer_final_locals: false
+    prefer_final_fields: false
+    prefer_expression_function_bodies: false
+    prefer_int_literals: false
+    prefer_single_quotes: false
+
+    # Flutter-specific best practices
+    use_build_context_synchronously: true
+    sized_box_for_whitespace: true
+    sort_constructors_first: false
+    sort_child_properties_last: true
+
+    # Unnecessary code
+    unnecessary_brace_in_string_interps: false
+    unnecessary_null_checks: false
+    unnecessary_this: false
+
+analyzer:
+  exclude:
+    - "**.g.dart"
+    - "**.freezed.dart"
+  errors:
+    missing_required_param: error
+    missing_return: error
+    todo: ignore
+    deprecated_member_use_from_same_package: ignore
